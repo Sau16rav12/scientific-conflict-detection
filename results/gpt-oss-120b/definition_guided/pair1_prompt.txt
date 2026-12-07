@@ -1,0 +1,60 @@
+You are analyzing scientific disagreements between
+research papers.
+
+Use the following conflict definitions:
+
+1. contradictory_results:
+The papers report opposing findings about the same
+scientific question under comparable conditions.
+
+2. methodological_disagreement:
+Differences in methods, data, baselines or experimental
+setups lead to different conclusions.
+
+3. replication_failure:
+A later study attempts to reproduce an earlier result
+but fails to obtain the same finding.
+
+4. definition_scope_mismatch:
+The apparent disagreement arises from different
+definitions, populations, conditions or problem scopes.
+
+5. effect_size_disagreement:
+Both studies report an effect in the same direction
+but disagree substantially on its magnitude.
+
+6. outdated_information:
+An earlier scientific claim is challenged by newer
+scientific evidence.
+
+Paper A:
+Title: Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting
+Abstract: Many real-world applications require the prediction of long sequence time-series, such as electricity consumption planning. Long sequence time-series forecasting (LSTF) demands a high prediction capacity of the model, which is the ability to capture precise long-range dependency coupling between output and input efficiently. Recent studies have shown the potential of Transformer to increase the prediction capacity. However, there are several severe issues with Transformer that prevent it from being directly applicable to LSTF, including quadratic time complexity, high memory usage, and inherent limitation of the encoder-decoder architecture. To address these issues, we design an efficient transformer-based model for LSTF, named Informer, with three distinctive characteristics: (i) a ProbSparse self-attention mechanism, which achieves O(L log L) in time complexity and memory usage, and has comparable performance on sequences’ dependency alignment. (ii) the self-attention distilling highlights dominating attention by halving cascading layer input, and efficiently handles extreme long input sequences. (iii) the generative style decoder, while conceptually simple, predicts the long time-series sequences at one forward operation rather than a step-by-step way, which drastically improves the inference speed of long-sequence predictions. Extensive experiments on four large-scale datasets demonstrate that Informer significantly outperforms existing methods and provides a new solution to the LSTF problem.
+
+Paper B:
+Title: Are Transformers Effective for Time Series Forecasting?
+Abstract: Recently, there has been a surge of Transformer-based solutions for the long-term time series forecasting (LTSF) task. Despite the growing performance over the past few years, we question the validity of this line of research in this work. Specifically, Transformers is arguably the most successful solution to extract the semantic correlations among the elements in a long sequence. However, in time series modeling, we are to extract the temporal relations in an ordered set of continuous points. While employing positional encoding and using tokens to embed sub-series in Transformers facilitate preserving some ordering information, the nature of the permutation-invariant self-attention mechanism inevitably results in temporal information loss. To validate our claim, we introduce a set of embarrassingly simple one-layer linear models named LTSF-Linear for comparison. Experimental results on nine real-life datasets show that LTSF-Linear surprisingly outperforms existing sophisticated Transformer-based LTSF models in all cases, and often by a large margin. Moreover, we conduct comprehensive empirical studies to explore the impacts of various design elements of LTSF models on their temporal relation extraction capability. We hope this surprising finding opens up new research directions for the LTSF task. We also advocate revisiting the validity of Transformer-based solutions for other time series analysis tasks (e.g., anomaly detection) in the future. Code is available at: https://github.com/cure-lab/LTSF-Linear.
+
+Before selecting the conflict type, consider:
+
+- Do the papers address the same research question?
+- Are the experimental conditions comparable?
+- Do the papers use different methods or baselines?
+- Could both findings be valid under different conditions?
+- Does the later paper explicitly challenge an earlier claim?
+
+Select the most appropriate conflict category.
+Do not classify findings as contradictory simply
+because their conclusions appear different.
+
+Return only a JSON object:
+
+{
+    "conflicting_claim": "...",
+    "conflict_type": "...",
+    "explanation": "..."
+}
+
+The explanation must contain two to four sentences.
+Do not invent evidence that is not present in the
+provided texts.

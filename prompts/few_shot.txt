@@ -1,0 +1,53 @@
+Your task is to identify the scientific disagreement
+between two research papers.
+
+Here are some examples:
+
+Example 1:
+Paper A finds that a new classification model
+outperforms existing methods.
+Paper B finds that the improvement disappears when
+stronger baseline models are used.
+
+Conflict type: methodological_disagreement
+
+Example 2:
+Paper A finds that a treatment is effective in adults.
+Paper B finds that the treatment is ineffective
+in children.
+
+Conflict type: definition_scope_mismatch
+
+Example 3:
+Paper A reports a positive effect in an experiment.
+Paper B repeats the experiment under equivalent
+conditions but cannot reproduce the effect.
+
+Conflict type: replication_failure
+
+Now analyze the following papers.
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}
+
+Choose one of the following conflict types:
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+Return only a JSON object in this format:
+
+{
+    "conflicting_claim": "...",
+    "conflict_type": "...",
+    "explanation": "..."
+}
+
+The explanation must contain two to four sentences.
+Base your answer only on the provided paper texts.

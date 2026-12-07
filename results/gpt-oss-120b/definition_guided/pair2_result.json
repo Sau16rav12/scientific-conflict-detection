@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A reports that LSTM models remain relatively accurate in predicting extreme rainfall‑runoff events even when such events are absent from the training data, whereas Paper B finds that stand‑alone LSTMs fail to extrapolate to extreme conditions, underpredicting discharge and showing unrealistic runoff responses.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Both papers address the same question of LSTM performance on extreme events, but they use different experimental designs, datasets, and baselines (real catchment data versus synthetic design storms). These methodological differences lead to divergent conclusions about the models' extrapolation ability. The disagreement stems from the distinct methods rather than an outright contradiction of the same evidence."
+}

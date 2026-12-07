@@ -1,0 +1,58 @@
+You are analyzing scientific disagreements between
+research papers.
+
+Use the following conflict definitions:
+
+1. contradictory_results:
+The papers report opposing findings about the same
+scientific question under comparable conditions.
+
+2. methodological_disagreement:
+Differences in methods, data, baselines or experimental
+setups lead to different conclusions.
+
+3. replication_failure:
+A later study attempts to reproduce an earlier result
+but fails to obtain the same finding.
+
+4. definition_scope_mismatch:
+The apparent disagreement arises from different
+definitions, populations, conditions or problem scopes.
+
+5. effect_size_disagreement:
+Both studies report an effect in the same direction
+but disagree substantially on its magnitude.
+
+6. outdated_information:
+An earlier scientific claim is challenged by newer
+scientific evidence.
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}
+
+Before selecting the conflict type, consider:
+
+- Do the papers address the same research question?
+- Are the experimental conditions comparable?
+- Do the papers use different methods or baselines?
+- Could both findings be valid under different conditions?
+- Does the later paper explicitly challenge an earlier claim?
+
+Select the most appropriate conflict category.
+Do not classify findings as contradictory simply
+because their conclusions appear different.
+
+Return only a JSON object:
+
+{
+    "conflicting_claim": "...",
+    "conflict_type": "...",
+    "explanation": "..."
+}
+
+The explanation must contain two to four sentences.
+Do not invent evidence that is not present in the
+provided texts.

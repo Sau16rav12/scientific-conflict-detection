@@ -1,0 +1,9 @@
+Compare the papers in the following order: identify their shared research question; distinguish each paper’s claims, methods and reported findings; check whether differences in baselines, data or conditions explain the apparent conflict; then select the most appropriate conflict category. Use this comparison to produce the final JSON only.
+
+Use only the supplied paper texts. Choose one conflict type from: contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information. Do not invent evidence or exaggerate a disagreement. If the evidence is insufficient, state that limitation in the explanation. Return only a valid JSON object with exactly three string fields: conflicting_claim, conflict_type, explanation. The explanation must be two to four sentences.
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}

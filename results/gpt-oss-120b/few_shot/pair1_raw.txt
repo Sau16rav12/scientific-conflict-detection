@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims Informer significantly outperforms existing methods on long sequence time-series forecasting, while Paper B reports that simple linear models outperform sophisticated Transformer-based models (including Informer) on the same task.",
+    "conflict_type": "contradictory_results",
+    "explanation": "The two papers present opposing empirical findings about the effectiveness of Transformer-based models for long-term time series forecasting. Paper A highlights Informer's superior performance, whereas Paper B demonstrates that a basic linear approach yields better results across multiple datasets."
+}

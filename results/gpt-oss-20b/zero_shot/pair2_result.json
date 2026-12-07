@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims that LSTM models accurately predict extreme rainfall–runoff events even when such events are absent from the training data, whereas Paper B reports that stand‑alone LSTMs cannot extrapolate beyond a theoretical discharge limit and exhibit concave runoff responses under extreme precipitation.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A demonstrates that both standard and mass‑conserving LSTMs maintain relative skill for high‑return‑period events compared with conventional models, implying reliable extrapolation. In contrast, Paper B finds that a stand‑alone LSTM fails to predict discharges above a calculated limit and shows decreasing runoff coefficients with increasing precipitation intensity, indicating poor extrapolation. The two studies therefore present opposing empirical findings on LSTM performance for extreme events."
+}

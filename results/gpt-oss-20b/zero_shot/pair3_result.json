@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A claims that STGCN outperforms state‑of‑the‑art baselines on traffic datasets, while Paper B claims that a non‑GNN approach (SimST) achieves comparable performance with much higher efficiency, implying GNNs are not essential.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A emphasizes the superiority of a graph‑convolutional framework for capturing spatio‑temporal correlations, whereas Paper B argues that simpler spatial learning techniques can match or exceed that performance while being far more efficient. This reflects a disagreement over whether GNNs are necessary for effective traffic forecasting. Both papers present empirical results, but they differ in the chosen modeling approach and its perceived importance."
+}

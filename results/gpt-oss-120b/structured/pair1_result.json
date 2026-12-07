@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Informer reports significant performance gains over existing Transformer and non‑Transformer baselines on long‑sequence time‑series forecasting, while LTSF‑Linear reports that a simple one‑layer linear model outperforms all Transformer‑based LTSF models (including Informer) on nine real‑world datasets.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Both papers address the same question—how effective Transformers are for long‑term time‑series forecasting—but reach opposite conclusions about their performance. Paper A evaluates Informer on four large‑scale datasets against prior deep models, whereas Paper B evaluates linear baselines on nine datasets and finds Transformers inferior. The differing dataset selections and baseline comparisons likely explain the divergent results, leading to a clear contradiction."
+}

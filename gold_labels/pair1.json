@@ -1,0 +1,21 @@
+{
+  "pair_id": "singh-pair1",
+  "domain": "time series forecasting",
+  "paper_a": {
+    "title": "Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting",
+    "authors": "Zhou et al.",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2012.07436"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": "Zeng et al.",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2205.13504"
+  },
+  "conflicting_claim": "Transformer models perform better than simpler models for long-term time series forecasting.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "In Table 1, Informer performs better than LSTMa on the ETTh1 dataset with a prediction length of 168.",
+  "evidence_b": "In Table 2, the authors compare simple linear models with Transformer models and show that linear models can achieve lower prediction errors.",
+  "explanation": "The first paper introduces Informer and shows that it performs better than the existing methods used for comparison. However, the second paper shows that even a simple linear model can perform better than Informer. The main reason for this disagreement is the difference in the baseline models and the forecasting methods used for comparison."
+}

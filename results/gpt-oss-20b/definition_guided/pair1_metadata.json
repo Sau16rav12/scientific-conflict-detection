@@ -1,0 +1,9 @@
+{
+    "model": "openai/gpt-oss-20b",
+    "pair": "pair1",
+    "strategy": "definition_guided",
+    "response_time_seconds": 8.05,
+    "returned_model": "openai/gpt-oss-20b",
+    "temperature": 0,
+    "source": "new_run"
+}

@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A reports that Informer outperforms existing methods, while Paper B reports that simple linear models outperform Transformers on the same task.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A demonstrates that Informer, a Transformer-based model, achieves superior performance on long‑sequence time‑series forecasting datasets. Paper B, however, shows that a simple one‑layer linear model (LTSF‑Linear) consistently outperforms all Transformer‑based models, including Informer, on nine real‑world datasets. The two studies therefore present directly opposing empirical findings regarding the effectiveness of Transformers for this task."
+}

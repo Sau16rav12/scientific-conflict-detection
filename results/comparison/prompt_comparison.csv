@@ -1,0 +1,5 @@
+﻿strategy,planned,valid,type_correct,type_accuracy_pct,claim_reviewed,claim_correct,claim_accuracy_pct,explanations_reviewed,average_quality,timed_runs,average_seconds
+zero_shot,6,6,0,0.0,0,0,,0,,6,1.2
+structured,6,6,0,0.0,0,0,,0,,6,1.36
+few_shot,6,6,0,0.0,0,0,,0,,6,1.89
+definition_guided,6,6,1,16.67,0,0,,0,,6,5.49

@@ -1,0 +1,3 @@
+﻿model,planned,valid,type_correct,type_accuracy_pct,claim_reviewed,claim_correct,claim_accuracy_pct,explanations_reviewed,average_quality,timed_runs,average_seconds
+openai/gpt-oss-20b,12,12,0,0.0,0,0,,0,,12,3.58
+openai/gpt-oss-120b,12,12,1,8.33,0,0,,0,,12,1.38

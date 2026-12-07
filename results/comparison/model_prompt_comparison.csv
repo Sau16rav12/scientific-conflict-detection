@@ -1,0 +1,9 @@
+﻿model,strategy,planned,valid,type_correct,type_accuracy_pct,claim_reviewed,claim_correct,claim_accuracy_pct,explanations_reviewed,average_quality,timed_runs,average_seconds
+openai/gpt-oss-20b,zero_shot,3,3,0,0.0,0,0,,0,,3,0.99
+openai/gpt-oss-20b,structured,3,3,0,0.0,0,0,,0,,3,0.9
+openai/gpt-oss-20b,few_shot,3,3,0,0.0,0,0,,0,,3,2.95
+openai/gpt-oss-20b,definition_guided,3,3,0,0.0,0,0,,0,,3,9.5
+openai/gpt-oss-120b,zero_shot,3,3,0,0.0,0,0,,0,,3,1.4
+openai/gpt-oss-120b,structured,3,3,0,0.0,0,0,,0,,3,1.83
+openai/gpt-oss-120b,few_shot,3,3,0,0.0,0,0,,0,,3,0.83
+openai/gpt-oss-120b,definition_guided,3,3,1,33.33,0,0,,0,,3,1.48

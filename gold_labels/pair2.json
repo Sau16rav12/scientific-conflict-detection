@@ -1,0 +1,21 @@
+{
+  "pair_id": "singh-pair2",
+  "domain": "hydrological forecasting",
+  "paper_a": {
+    "title": "Deep learning rainfall-runoff predictions of extreme events",
+    "authors": "Frame et al.",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.5194/hess-26-3377-2022"
+  },
+  "paper_b": {
+    "title": "Unveiling the limits of deep learning models in hydrological extrapolation tasks",
+    "authors": "Baste et al.",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.5194/hess-29-5871-2025"
+  },
+  "conflicting_claim": "LSTM models can accurately predict extreme rainfall-runoff events that were not seen during training.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "The results and the published correction show that the LSTM performs well for extreme events excluded from training and performs better than SAC-SMA, but not always better than the National Water Model.",
+  "evidence_b": "In the abstract, the authors mention that their LSTM model cannot predict discharge above 73 mm/day, even though the maximum discharge in the training data is 183 mm/day.",
+  "explanation": "The first paper shows that LSTM models can perform well even when extreme events are not included in the training data. The second paper shows that LSTM models have limitations when predicting events under more extreme rainfall conditions. The difference is mainly because the first paper uses historical extreme events, whereas the second paper uses synthetic rainfall events that can go beyond historical observations."
+}

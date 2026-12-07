@@ -1,0 +1,60 @@
+You are analyzing scientific disagreements between
+research papers.
+
+Use the following conflict definitions:
+
+1. contradictory_results:
+The papers report opposing findings about the same
+scientific question under comparable conditions.
+
+2. methodological_disagreement:
+Differences in methods, data, baselines or experimental
+setups lead to different conclusions.
+
+3. replication_failure:
+A later study attempts to reproduce an earlier result
+but fails to obtain the same finding.
+
+4. definition_scope_mismatch:
+The apparent disagreement arises from different
+definitions, populations, conditions or problem scopes.
+
+5. effect_size_disagreement:
+Both studies report an effect in the same direction
+but disagree substantially on its magnitude.
+
+6. outdated_information:
+An earlier scientific claim is challenged by newer
+scientific evidence.
+
+Paper A:
+Title: Spatio-Temporal Graph Convolutional Networks: A Deep Learning Framework for Traffic Forecasting
+Abstract: Timely accurate traffic forecast is crucial for urban traffic control and guidance. Due to the high nonlinearity and complexity of traffic flow, traditional methods cannot satisfy the requirements of mid-and-long term prediction tasks and often neglect spatial and temporal dependencies. In this paper, we propose a novel deep learning framework, Spatio-Temporal Graph Convolutional Networks (STGCN), to tackle the time series prediction problem in traffic domain. Instead of applying regular convolutional and recurrent units, we formulate the problem on graphs and build the model with complete convolutional structures, which enable much faster training speed with fewer parameters. Experiments show that our model STGCN effectively captures comprehensive spatio-temporal correlations through modeling multi-scale traffic networks and consistently outperforms state-of-the-art baselines on various real-world traffic datasets.
+
+Paper B:
+Title: Do We Really Need Graph Neural Networks for Traffic Forecasting?
+Abstract: Spatio-temporal graph neural networks (STGNN) have become the most popular solution to traffic forecasting. While successful, they rely on the message passing scheme of GNNs to establish spatial dependencies between nodes, and thus inevitably inherit GNNs’ notorious inefficiency. Given these facts, in this paper, we propose an embarrassingly simple yet remarkably effective spatio-temporal learning approach, entitled SimST. Specifically, SimST approximates the efficacies of GNNs by two spatial learning techniques, which respectively model local and global spatial correlations. Moreover, SimST can be used alongside various temporal models and involves a tailored training strategy. We conduct experiments on five traffic benchmarks to assess the capability of SimST in terms of efficiency and effectiveness. Empirical results show that SimST improves the prediction throughput by up to 39 times compared to more sophisticated STGNNs while attaining comparable performance, which indicates that GNNs are not the only option for spatial modeling in traffic forecasting.
+
+Before selecting the conflict type, consider:
+
+- Do the papers address the same research question?
+- Are the experimental conditions comparable?
+- Do the papers use different methods or baselines?
+- Could both findings be valid under different conditions?
+- Does the later paper explicitly challenge an earlier claim?
+
+Select the most appropriate conflict category.
+Do not classify findings as contradictory simply
+because their conclusions appear different.
+
+Return only a JSON object:
+
+{
+    "conflicting_claim": "...",
+    "conflict_type": "...",
+    "explanation": "..."
+}
+
+The explanation must contain two to four sentences.
+Do not invent evidence that is not present in the
+provided texts.

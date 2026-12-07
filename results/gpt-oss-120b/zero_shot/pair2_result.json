@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Paper A reports that LSTM models remain relatively accurate in predicting extreme rainfall‑runoff events, even without extreme events in training, whereas Paper B finds that stand‑alone LSTMs cannot extrapolate to extreme precipitation, underpredicting discharge and showing unrealistic runoff responses.",
+    "conflict_type": "contradictory_results",
+    "explanation": "The two studies draw opposite conclusions about the ability of LSTM‑based hydrological models to handle extreme events. Paper A’s results suggest reliable extreme‑event prediction, while Paper B provides evidence of systematic underprediction and a theoretical discharge limit. This direct clash in reported performance constitutes a contradictory‑results disagreement."
+}
